@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4dabf7, #9775fa);
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    color: white;
+}
+
+input {
+    width: 120px;
+    padding: 12px;
+    font-size: 22px;
+    text-align: center;
+    border: none;
+    border-radius: 12px;
+    outline: none;
+}
+
+button {
+    margin: 15px 10px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    color: white;
+}
+
+.odd-btn {
+    background: #ff6b6b;
+}
+
+.even-btn {
+    background: #4dabf7;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
